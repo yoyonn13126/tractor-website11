@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>耕耘機</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.1/dist/umd/popper.min.js" integrity="sha384-W8fXfP3gkOKtndU4JGtKDvXbO53Wy8SZCQHczT5FMiiqmQfUpWbYdTil/SxwZgAN" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.min.js" integrity="sha384-skAcpIdS7UcVUC05LJ9Dxay8AXcDYfBJqt1CJ85S/CFujBsIzCIv+l9liuYLaMQ/" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="container">
+        <nav class="navbar navbar-expand-lg navbar-light bg-info">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"><img src="picture/kubota_tractor_corporation_logo.jpg" width="50" height="50"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarScroll">
+                    <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarScrollingDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">首頁</a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarScrollingDropdown">
+                                <li><a class="dropdown-item" href="#a1">john deere 6195m</a></li>
+                                <li><a class="dropdown-item" href="#a2">valtra N175</a></li>
+                                <li><a class="dropdown-item" href="#a3">NEW HOLLAND T6090</a></li>
+                                <li><a class="dropdown-item" href="#a4">massey ferguson 7S180</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="寶馬商店.html" target="_blank">商品</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">聯絡</a>
+                        </li>
+                        
+                    </ul>
+                    <form class="d-flex" onsubmit="searchBrand(event)">
+                        <input id="brandSearch" class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                        <button class="btn btn-warning" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+        <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="picture/8295r.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="picture/t7.270.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="picture/T234.jpg" class="d-block w-100" alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <script>
+function searchBrand(e) {
+          e.preventDefault();
+              const keyword = document.getElementById("brandSearch").value.trim().toLowerCase();
+        let targetId = "";
+
+  if (keyword.includes("john") || keyword.includes("deere") || keyword.includes("6195") || keyword.includes("強鹿")) {
+    targetId = "a1";
+  } else if (keyword.includes("valtra") || keyword.includes("175") || keyword.includes("寶馬")) {
+    targetId = "a2";
+  } else if (keyword.includes("new") || keyword.includes("holland") || keyword.includes("6090") || keyword.includes("新荷蘭")) {
+    targetId = "a3";
+  } else if (keyword.includes("massey") || keyword.includes("ferguson") || keyword.includes("7s") || keyword.includes("180")) {
+    targetId = "a4";
+  }
+
+  if (targetId) {
+    document.getElementById(targetId).scrollIntoView({ behavior: "smooth" });
+  } else {
+    alert("找不到對應品牌，請輸入 john deere、valtra、new holland 或 massey ferguson");
+  }
+}
+</script>
+    </header>
+
+    <!-- 區塊 1: john deere 6195m -->
+    <div class="container mt-5 mb-5 ">
+        <div class="row">
+            <div class="col-md-6  ">
+                <h1 id="a1" >john deere 6195m</h1>
+                <p id="b1" style="color: #1b5e20;">John Deere 6195M 在台灣農機市場中，是大型水田代耕、旱作翻耕與重型整地領域的經典指標機型，
+                           以結構堅固與高妥善率深受專業代耕業者信賴。動力搭載 6.8 升 PowerTech PVS 六缸渦輪增壓共軌柴油引擎，最大馬力可達 206 匹，
+                           具備充沛低速扭力，面對台灣中南部深厚黏重的水田泥地依然穩定推進。配備 20 進 20 退多段動力換檔變速箱與無離合器前進後退梭動控制，
+                           田間往復作業省力流暢。全車擁有 7,555 公斤紮實車重與高規格後舉升能力，掛載大型迴轉犁時車身平穩不易翹頭，加上寬敞靜音的懸吊駕駛室與完善後勤維修體系，
+                           長年居於台灣大馬力曳引機主力之列。</p>
+            </div>
+            <div class="col-md-6">
+                  <IMG src="picture/6195M.jpg" alt="jpg" class="img-fluid">
+                <table class="table mt-3">
+              <tr>
+                 <th>最大馬力</th>
+                 <td>206 hp</td>
+              </tr>
+              <tr>
+                 <th>排檔型式</th>
+                 <td>20 F/20 R</td>
+              </tr>
+              <tr>
+                 <th>重量</th>
+                 <td>7,555 kg</td>
+         </tr>
+  </table>
+</div>
+    </div>
+
+    <!-- 區塊 2: valtra N175 -->
+    <div class="container mt-5 mb-5">
+        <div class="row">
+            <div class="col-md-6">
+                <h2 id="a2">valtra N175</h2>
+                <p id="b2" style="color: #dc3545;">來自芬蘭的 Valtra（台灣農民慣稱「寶馬」）N175，是台灣中高馬力水田與旱作耕耘市場中極具代表性的旗艦四缸機型。
+                           不同於傳統同級距多採用六缸引擎，N175 搭載 4.9 升 AGCO Power 四缸渦輪增壓引擎，最大馬力可達 201 匹，
+                           兼顧強大扭力輸出、短軸距與極佳轉向靈活度，特別適合台灣田區面積零散、田埂狹窄且需要頻繁原地迴轉的水田耕作環境。
+                           傳動系統具備 30 進 30 退多段動力換檔與無離合器梭動控制，搭配高離地間隙與優異前後配重，能穩定掛載大型迴轉犁與整地農具。
+                           其北歐人體工學靜音駕駛艙視野開闊、操控直覺，在台灣代耕業者間向來以高妥善率、省油耐用與保值性佳著稱。</p>
+                
+            </div>
+            <div class="col-md-6">
+                   <img src="picture/N175 2.jpg" class="img-fluid" alt="jpg">
+                   <table class="table mt-3">
+             <tr>
+                <th>最大馬力</th>
+                <td>201 hp</td>
+             </tr>
+             <tr>
+                <th>排檔型式</th>
+                <td>30 F / 30 R</td>
+            </tr>
+            <tr>
+                <th>重量</th>
+                <td>5,580 公斤</td>
+            </tr>
+  </table>
+       </div>
+    </div>
+
+    <!-- 區塊 3: NEW HOLLAND T6090 -->
+    <div class="container mt-5 mb-5">
+        <div class="row">
+            <div class="col-md-6">
+                <h3 id="a3">NEW HOLLAND T6090</h3>
+                <p id="b3" style="color: #007bff;">New Holland T6090 在台灣農業市場中，主要鎖定大面積水田整地、旱作耕耘與重型迴轉犁代耕作業，
+                           屬於備受大型代耕業者與合作社信賴的經典中高馬力曳引機。
+                           動力搭載 6.7 升六缸高壓共軌渦輪增壓引擎，額定馬力 192 匹，開啟動力管理系統後最大可輸出達 201 匹，
+                           面對台灣中南部深厚黏重的水田泥地依然具備充沛扭力。配備 18 進 6 退半自動微電腦變速箱與無離合器前進後退梭動控制，
+                           搭配獨特 SuperSteer 超級轉向系統，最大轉向角達 65 度，在田埂邊迴轉極為靈巧省力。
+                           全車具備 8,257 公斤強大後舉升力與寬敞靜音的 Horizon 懸吊駕駛艙，兼具高效能、高妥善率與舒適操作體驗。</p>
+            </div>
+           <div class="col-md-6">
+                    <img src="picture/T6090.jpg" class="img-fluid" alt="jpg">
+                    <table class="table mt-3">
+             <tr>
+                <th>最大馬力</th>
+                <td>201 hp</td>
+             </tr>
+             <tr>
+                <th>排檔型式</th>
+                <td>18F/6R</td>
+            </tr>
+             <tr>
+                <th>重量</th>
+                <td>5,950 公斤</td>
+             </tr>
+  </table>
+           </div>
+    </div>
+    
+    
+    <!-- 區塊 4: massey ferguson 7S180 -->
+    <div class="container mt-5 mb-5">
+        <div class="row">
+            <div class="col-md-6">
+                <h4 id="a4">massey ferguson 7S180</h4>
+                <p id="b4" style="color: #fd7e14;">Massey Ferguson 7S.180 在台灣主要引進於中大型水田與旱作耕耘領域，
+                           是品牌旗艦 S 系列中的主力中高馬力機型。動力搭載 6.6 升六缸共軌柴油引擎，
+                           額定馬力 180 匹，搭配 EPM 動力管理系統可提升至 210 匹，面對台灣中南部黏重水田的深耕、整地與重型迴轉犁作業依然游刃有餘。
+                           變速箱採用 Dyna-6 半自動無段感換檔設計，提供前進 24 檔與後退 24 檔，田間往復作業無須頻繁踩踏離合器，操作順暢省力。
+                           其後舉升能力高達 8,100 公斤，能穩定掛載大型農具並保持優異的輪軸配重與操控靈活度。
+                           在台灣農機市場中，7S.180 兼顧高輸出效能、舒適靜音駕駛艙與合理保養門檻，深受大型代耕業者與合作社青睞。</p>
+            </div>
+            <div class="col-md-6">
+               <img src="picture/massey-ferguson-7s-180,b76b6cc4.jpg" class="img-fluid" alt="jpg">
+               <table class="table mt-3">
+              <tr>
+                   <th>最大馬力</th>
+                   <td>210 hp</td>
+              </tr>
+             <tr>
+                   <th>排檔型式</th>
+                   <td>24F/24R</td>
+             </tr>
+             <tr>
+                <th>重量</th>
+                  <td>6,300 - 7,500 公斤</td>
+             </tr>
+  </table>
+            </div>
+    </div>
+    
+    <div class="container mt-5 mb-5">
+        <div>
+            <ol>
+                <li><a href="./video/6195m.mp4" target="_blank">6195M</a></li>
+                <li><a href="./video/valtra.mp4" target="_blank">N175</a></li>
+                 <li><a href="./video/nh.mp4" target="_blank">T6090</a></li>
+                <li><a href="./video/mf.mp4" target="_blank">7S180</a></li>
+            </ol>
+        </div>
+     </div>
+    
+    <!-- add data-bs-theme="dark" on <footer> (or <html>) -->
+<footer class="bg-dark text-light mt-auto py-5" data-bs-theme="dark">
+  <div class="container text-center">
+    <h5 class="mb-3">品牌</h5>
+    <div class="d-flex justify-content-center gap-3 mb-4 fs-4">
+      <a class="link-light" href="#" aria-label="X (Twitter)"><i class="bi bi-twitter-x"></i></a>
+      <a class="link-light" href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      <a class="link-light" href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a class="link-light" href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+    </div>
+    <ul class="list-inline small mb-3">
+     <li class="list-inline-item"><a class="link-secondary text-decoration-none" href="#a1">john deere</a></li>
+     <li class="list-inline-item"><a class="link-secondary text-decoration-none mx-3" href="#a2">valtra</a></li>
+     <li class="list-inline-item"><a class="link-secondary text-decoration-none" href="#a3">NEW HOLLAND</a></li>
+     <li class="list-inline-item"><a class="link-secondary text-decoration-none mx-3" href="#a4">massey ferguson</a></li>
+    </ul>
+    <span class="text-body-secondary small">&copy; 2026 cultivator.</span>
+  </div>
+</footer>
+</body>
+
+</html>
